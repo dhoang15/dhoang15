@@ -27,5 +27,5 @@
 </p>
 
 <p align="center">
-  <sub>auto-updated by GitHub Actions · last run 2026-12-11</sub>
+  <sub>auto-updated by GitHub Actions · last run 2026-12-12</sub>
 </p>
