@@ -1,31 +1,47 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Võ Nguyễn Duy Hoàng — backend developer" width="100%" />
-</p>
+<h1 align="center">Võ Nguyễn Duy Hoàng</h1>
+<p align="center"><strong>University Student · Aspiring Backend Engineer</strong></p>
+<p align="center">Building reliable APIs, data systems, and practical engineering projects.</p>
 
-<p align="center">
-  <img src="./assets/projects.svg" alt="Pinned projects" width="100%" />
-</p>
+---
 
-<p align="center">
-  <sub><a href="https://github.com/dhoang15/Nhom19minicloud">Nhom19minicloud</a> · <a href="https://github.com/dhoang15/web_pos_fashion">web_pos_fashion</a></sub>
-</p>
+### About me
 
-<p align="center">
-  <img src="./assets/stack.svg" alt="Language breakdown" width="100%" />
-</p>
+- Third-year university student at Ton Duc Thang University, Vietnam.
+- Preparing for a **Backend Software Engineering internship in 2027**.
+- Current learning focus: Java, Spring Boot, PostgreSQL, testing, Docker and Git.
+- I want to understand how systems behave under real constraints: concurrent requests, failures, and changing data.
 
-<p align="center">
-  <img src="./assets/activity.svg" alt="Recently pushed repositories" width="100%" />
-</p>
+### 2027 project roadmap
 
-<p align="center">
-  <img src="./assets/stats.svg" alt="GitHub stats and contributions" width="100%" />
-</p>
+These are **planned personal projects**. I will update each status and link as I implement, test and document it.
 
-<p align="center">
-  <a href="https://github.com/dhoang15"><img src="https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=0b1020" alt="GitHub" /></a>
-</p>
+| Project | Engineering problem | Planned stack | Status |
+| --- | --- | --- | --- |
+| **SlotGuard** | Prevent overbooking and duplicate reservations under concurrency | Java · Spring Boot · PostgreSQL | Planned |
+| **RelayOps** | Reliable asynchronous jobs, retries and recovery | Java · RabbitMQ · PostgreSQL · Docker | Planned |
+| **PolicyLens VN** | Vietnamese document retrieval with source validation | Python · FastAPI · BM25 · embeddings | Planned |
 
-<p align="center">
-  <sub>auto-updated by GitHub Actions · last run 2026-12-27</sub>
-</p>
+[View my engineering roadmap and project milestones →](./ROADMAP.md)
+
+### Selected academic and learning projects
+
+| Repository | Overview |
+| --- | --- |
+| [MyMiniCloud](https://github.com/dhoang15/Nhom19minicloud) | Academic team project: containerized multi-service infrastructure, identity, object storage, gateway and monitoring |
+| [B'TRIPLE POS](https://github.com/dhoang15/web_pos_fashion) | Fashion point-of-sale web application using PHP/PDO, JavaScript and a relational database |
+| [Student Management](https://github.com/dhoang15/Student-Management) | Introductory Java practice |
+
+### Technology focus
+
+**Learning now:** Java · OOP · SQL · Git · HTTP/REST  
+**Building toward:** Spring Boot · PostgreSQL · JUnit · Docker · RabbitMQ · GitHub Actions · Python/FastAPI
+
+I use GitHub to document working code, design decisions, tests, reproducible experiments and lessons learned. Planned skills and projects are not presented as completed work.
+
+<details>
+<summary>GitHub repository activity and language statistics</summary>
+
+<p align="center"><img src="./assets/activity.svg" alt="Recent repository activity" width="100%" /></p>
+<p align="center"><img src="./assets/stack.svg" alt="Languages across public repositories (not a measure of proficiency)" width="100%" /></p>
+
+</details>

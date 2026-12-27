@@ -1,7 +1,8 @@
 {
-  "title": "backend developer",
+  "title": "backend engineering student",
   "maxProjects": 6,
   "maxLanguages": 5,
   "links": [],
-  "projectsSource": "pinned"
+  "projectsSource": "pinned",
+  "generateReadme": false
 }

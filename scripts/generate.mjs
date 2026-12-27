@@ -289,5 +289,8 @@ ${img('stats.svg', 'GitHub stats and contributions')}
   <sub>auto-updated by GitHub Actions · last run ${runDate}</sub>
 </p>
 `;
-fs.writeFileSync(readmePath, readme);
+// Keep the hand-written portfolio README intact while refreshing SVG assets.
+if (preview || cfg.generateReadme !== false || !fs.existsSync(readmePath)) {
+  fs.writeFileSync(readmePath, readme);
+}
 console.log('Generated into', dir, svgChanged ? '(updated)' : '(no SVG changes)');
