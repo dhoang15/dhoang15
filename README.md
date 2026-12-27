@@ -1,47 +1,47 @@
 <h1 align="center">Võ Nguyễn Duy Hoàng</h1>
-<p align="center"><strong>University Student · Aspiring Backend Engineer</strong></p>
-<p align="center">Building reliable APIs, data systems, and practical engineering projects.</p>
+<p align="center"><strong>Computer Networks &amp; Data Communications Student · Backend &amp; DevOps</strong></p>
+<p align="center">Programming foundations • Reliable APIs • Data integrity • Software delivery</p>
 
 ---
 
 ### About me
 
-- Third-year university student at Ton Duc Thang University, Vietnam.
-- Preparing for a **Backend Software Engineering internship in 2027**.
-- Current learning focus: Java, Spring Boot, PostgreSQL, testing, Docker and Git.
-- I want to understand how systems behave under real constraints: concurrent requests, failures, and changing data.
+I am a third-year Computer Networks and Data Communications student at Ton Duc Thang University, Vietnam. I am building a strong software engineering foundation using **Java as my primary language**, with a focus on backend systems, infrastructure and secure software delivery.
 
-### 2027 project roadmap
+My goal is not to collect frameworks. I want to understand the principles behind programming, databases, networking, concurrency, testing and deployment so that I can learn a new language or technology when a project requires it.
 
-These are **planned personal projects**. I will update each status and link as I implement, test and document it.
+### 2027 engineering portfolio
 
-| Project | Engineering problem | Planned stack | Status |
+These are research-inspired **planned personal projects**, not completed products. Implementation status, measured results, tests and repository links will be updated as the work progresses.
+
+| Project | Engineering problem | Planned technologies | Status |
 | --- | --- | --- | --- |
-| **SlotGuard** | Prevent overbooking and duplicate reservations under concurrency | Java · Spring Boot · PostgreSQL | Planned |
-| **RelayOps** | Reliable asynchronous jobs, retries and recovery | Java · RabbitMQ · PostgreSQL · Docker | Planned |
-| **PolicyLens VN** | Vietnamese document retrieval with source validation | Python · FastAPI · BM25 · embeddings | Planned |
+| **StockGuard Inventory** | Consistent inventory reservations under contention, expiration and retries | Java · Spring Boot · PostgreSQL | Planned |
+| **RelayOps Resilience** | Durable asynchronous jobs, retry amplification and recovery under faults | Java · RabbitMQ · PostgreSQL · Docker | Planned |
+| **VibeGuard Quality Gate** | Evidence-based functional and security checks before releasing AI-assisted web applications | Java · Spring Boot · CI · Static/Dependency Analysis | Planned |
 
-[View my engineering roadmap and project milestones →](./ROADMAP.md)
+[Engineering roadmap, experiments and quality criteria →](./ROADMAP.md)
 
 ### Selected academic and learning projects
 
 | Repository | Overview |
 | --- | --- |
-| [MyMiniCloud](https://github.com/dhoang15/Nhom19minicloud) | Academic team project: containerized multi-service infrastructure, identity, object storage, gateway and monitoring |
-| [B'TRIPLE POS](https://github.com/dhoang15/web_pos_fashion) | Fashion point-of-sale web application using PHP/PDO, JavaScript and a relational database |
-| [Student Management](https://github.com/dhoang15/Student-Management) | Introductory Java practice |
+| [MyMiniCloud](https://github.com/dhoang15/Nhom19minicloud) | Academic team project: containerized infrastructure, identity, object storage, gateway and monitoring |
+| [B'TRIPLE POS](https://github.com/dhoang15/web_pos_fashion) | Fashion point-of-sale application using PHP/PDO, JavaScript and relational data |
+| [Student Management](https://github.com/dhoang15/Student-Management) | Introductory Java and object-oriented programming practice |
 
-### Technology focus
+### Learning focus
 
-**Learning now:** Java · OOP · SQL · Git · HTTP/REST  
-**Building toward:** Spring Boot · PostgreSQL · JUnit · Docker · RabbitMQ · GitHub Actions · Python/FastAPI
+**Primary language:** Java 21 — syntax, OOP, collections, data structures, concurrency, JVM, testing and debugging.  
+**Data and APIs:** SQL (previously studied MySQL and SQL Server; practicing PostgreSQL), HTTP, REST, transactions, authorization and indexes.  
+**Delivery and operations:** Linux, TCP/IP, DNS, Git, Docker, CI/CD, observability, cloud fundamentals and secure development.
 
-I use GitHub to document working code, design decisions, tests, reproducible experiments and lessons learned. Planned skills and projects are not presented as completed work.
+I document reproducible experiments and honest limitations, using synthetic data and authorized local labs. Planned technologies do not represent professional experience.
 
 <details>
 <summary>GitHub repository activity and language statistics</summary>
 
 <p align="center"><img src="./assets/activity.svg" alt="Recent repository activity" width="100%" /></p>
-<p align="center"><img src="./assets/stack.svg" alt="Languages across public repositories (not a measure of proficiency)" width="100%" /></p>
+<p align="center"><img src="./assets/stack.svg" alt="Public repository language distribution (not a proficiency rating)" width="100%" /></p>
 
 </details>

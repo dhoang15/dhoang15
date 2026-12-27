@@ -1,43 +1,46 @@
-# Backend Engineering Portfolio — 2027
+# Engineering Foundations & Portfolio — 2027
 
-This is a learning plan, not a record of completed work. Each repository will have a small working version before advanced experiments.
+**Primary language: Java 21.** The goal is transferable software engineering ability, not framework memorization. SQL, Linux, networks, Git, Docker, CI/CD, testing and secure delivery support both backend and DevOps. Bash is for shell automation; other general-purpose languages are optional later.
 
-## Foundations — January
-- [ ] Java 21: syntax, OOP, collections, exceptions, Maven and JUnit
-- [ ] Git: meaningful commits, branches, code review and clean READMEs
-- [ ] SQL: PostgreSQL, keys, constraints, joins, transactions and indexes
-- [ ] HTTP, JSON, REST API and Spring Boot
-- [ ] Explain complexity and practice arrays, strings, hash maps, stacks and queues
+This is a learning plan; the projects below are planned. Do not treat a checked milestone or expected outcome as a measured result.
 
-## 1. SlotGuard — booking API (target: March)
-- [ ] API + database migrations for rooms, slots, reservations and cancellations
-- [ ] Authentication, authorization, validation and ownership tests
-- [ ] Compare atomic conditional updates and row-level locking in a local lab
-- [ ] Handle idempotent reservation retries and cancellation
-- [ ] Benchmark synthetic concurrent requests; report oversell, latency and conflicts honestly
-- [ ] Docker Compose, CI, tests, architecture, reproducible demo
+## Foundations — December 2026 to February 2027
+- [ ] Java: syntax, types, functions, OOP/interfaces, errors, Collections, algorithms/complexity, JVM, I/O, threads and concurrency
+- [ ] Git/branches/PR, Maven, debugging and JUnit
+- [ ] PostgreSQL: translate familiar MySQL/SQL Server SQL, constraints, joins, transactions, indexing, EXPLAIN and migrations
+- [ ] TCP/IP, DNS, HTTP/TLS concepts, Linux, shell commands, service logs and API troubleshooting
+- [ ] Spring Boot REST, validation, authentication/authorization, integration tests and Docker Compose
 
-References: [Serializable Snapshot Isolation in PostgreSQL](https://arxiv.org/abs/1208.4179), [PostgreSQL transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html), [OWASP API authorization](https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/).
+## 1. StockGuard Inventory — consistency under contention (target: March 2027)
+- [ ] Synthetic warehouse/SKUs, reservation/confirm/cancel/expiry API and idempotency
+- [ ] Database constraints, ownership checks, transactional stock transitions
+- [ ] Compare atomic conditional updates vs row-level locking with uniform/hot-SKU workloads
+- [ ] Check inventory invariants, race between confirm and expiry, duplicate retries, rollback; record actual p95/throughput/conflicts
+- [ ] Automated tests, reproducible local benchmark, CI, Docker and demo
 
-## 2. RelayOps — durable job processing (target: May)
-- [ ] Compare synchronous CSV report generation with asynchronous job acceptance
-- [ ] Local RabbitMQ producer/consumer, status endpoint, bounded retries and DLQ
-- [ ] PostgreSQL transactional outbox and consumer deduplication
-- [ ] Simulate broker/worker failures locally; verify recovery and data integrity
-- [ ] Measure acceptance and completion latency separately; metrics and dashboards
-- [ ] Document delivery guarantees, limits and reproduction steps
+References: [PostgreSQL SSI](https://arxiv.org/abs/1208.4179), [transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html), [idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/).
 
-References: [Transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html), [RabbitMQ confirms](https://www.rabbitmq.com/docs/confirms), [End-to-End Arguments in System Design](https://www.cs.cmu.edu/~dga/15-849/papers/saltzer-e2e.pdf).
+## 2. RelayOps Resilience — reliable background jobs (target: May 2027)
+- [ ] Synthetic asynchronous CSV report API, job states, RabbitMQ consumer/producer and durable database records
+- [ ] Outbox, publisher confirms, ack-after-commit and duplicate-effect prevention
+- [ ] Bounded retries/backoff/jitter, dead-letter state, queue admission and deadlines
+- [ ] Compare retry amplification and recovery after a controlled fake dependency outage; reconcile all accepted jobs
+- [ ] Observe queue depth/age, accepted and completed latency separately, goodput and failures; Docker/CI/dashboard/runbook
 
-## 3. PolicyLens VN — document retrieval (target: July)
-- [ ] Python/FastAPI with synthetic Vietnamese policy documents and metadata
-- [ ] Compare lexical/BM25, multilingual dense retrieval and hybrid ranking
-- [ ] Return verifiable citations; clarify or abstain when evidence is insufficient
-- [ ] Freeze evaluation settings using a development set; test on a held-out set
-- [ ] Measure Recall@5, citation support, abstention and latency
-- [ ] Docker, pytest, evaluation report and reproducible demo
+References: [Metastable Failures in the Wild](https://www.usenix.org/conference/osdi22/presentation/huang-lexiang), [AWS transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html), [AWS limit retries](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel05-bp03.html).
 
-References: [Vietnamese information retrieval study](https://aclanthology.org/2026.findings-eacl.110/), [RAG](https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html), [RAGAS](https://aclanthology.org/2024.eacl-demo.16/).
+## 3. VibeGuard Quality Gate — evidence before releasing AI-assisted web apps (target: June 2027)
+- [ ] Java quality evidence service/CLI for owned local sample projects only
+- [ ] Parse trusted CI test reports, static analysis, dependency/SBOM, secret-check and a subset of ASVS controls
+- [ ] Explicit PASS/FAIL/REVIEW/UNKNOWN policies, evidence by commit, missing report fail-closed and manual business-logic review
+- [ ] Compare build/test-only vs combined gate on 20–30 synthetic labeled fixtures; evaluate precision, recall, misses and runtime
+- [ ] HTML/JSON report, tests, CI, reproducible demo, limitations. No arbitrary public URL scanning, untrusted code execution, real credentials, automatic exploits or blanket claim that a passing build is secure.
 
-## Engineering quality
-Each project should contain a README with quick start, architecture and limitations; automated tests; test commands and observed results; synthetic data only; no secrets. Use commits to show real progress, not empty contributions. Benchmark only my local test systems. Start applying when the first project is demonstrable; improve the portfolio based on interview feedback.
+References: [Vibe-coded application security study (2026 preprint)](https://arxiv.org/abs/2606.23130), [WebTestBench (2026 preprint)](https://arxiv.org/abs/2603.25226), [OWASP ASVS](https://asvs.owasp.org/), [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final).
+
+## Quality and professional preparation — June–July
+- [ ] Reproduce each project from a fresh clone: README, architecture, setup, tests, data sources and limitations.
+- [ ] Linux/Docker, CI/CD, health/readiness, monitoring and an IaC/cloud fundamentals lab when resources allow.
+- [ ] Practice one small algorithm/API equivalent in a second language only after understanding the original principles.
+- [ ] Record only measured outcomes. Keep existing academic/team contributions explicitly labeled.
+- [ ] Build an English one-page CV and prepare for interviews when the foundation and projects are demonstrable.
