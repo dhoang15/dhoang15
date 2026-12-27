@@ -1,47 +1,30 @@
 <h1 align="center">Võ Nguyễn Duy Hoàng</h1>
-<p align="center"><strong>Computer Networks &amp; Data Communications Student · Backend &amp; DevOps</strong></p>
-<p align="center">Programming foundations • Reliable APIs • Data integrity • Software delivery</p>
+<p align="center">
+  <strong>Computer Networks &amp; Data Communications Student · Backend Engineering &amp; DevOps</strong><br/>
+  <a href="https://www.linkedin.com/in/duy-hoang-backend/">LinkedIn</a> · Ho Chi Minh City, Vietnam
+</p>
 
----
+### About
 
-### About me
+I am a student at Ton Duc Thang University interested in backend engineering, reliable systems, and secure software delivery. My academic work includes a containerized infrastructure lab and a retail point-of-sale application.
 
-I am a third-year Computer Networks and Data Communications student at Ton Duc Thang University, Vietnam. I am building a strong software engineering foundation using **Java as my primary language**, with a focus on backend systems, infrastructure and secure software delivery.
+Java is my primary language for building software engineering fundamentals. I have studied relational databases with MySQL and SQL Server, computer networking, Linux fundamentals, Git and Docker.
 
-My goal is not to collect frameworks. I want to understand the principles behind programming, databases, networking, concurrency, testing and deployment so that I can learn a new language or technology when a project requires it.
+### Selected projects
 
-### 2027 engineering portfolio
-
-These are research-inspired **planned personal projects**, not completed products. Implementation status, measured results, tests and repository links will be updated as the work progresses.
-
-| Project | Engineering problem | Planned technologies | Status |
-| --- | --- | --- | --- |
-| **StockGuard Inventory** | Consistent inventory reservations under contention, expiration and retries | Java · Spring Boot · PostgreSQL | Planned |
-| **RelayOps Resilience** | Durable asynchronous jobs, retry amplification and recovery under faults | Java · RabbitMQ · PostgreSQL · Docker | Planned |
-| **VibeGuard Quality Gate** | Evidence-based functional and security checks before releasing AI-assisted web applications | Java · Spring Boot · CI · Static/Dependency Analysis | Planned |
-
-[Engineering roadmap, experiments and quality criteria →](./ROADMAP.md)
-
-### Selected academic and learning projects
-
-| Repository | Overview |
+| Project | What it demonstrates |
 | --- | --- |
-| [MyMiniCloud](https://github.com/dhoang15/Nhom19minicloud) | Academic team project: containerized infrastructure, identity, object storage, gateway and monitoring |
-| [B'TRIPLE POS](https://github.com/dhoang15/web_pos_fashion) | Fashion point-of-sale application using PHP/PDO, JavaScript and relational data |
-| [Student Management](https://github.com/dhoang15/Student-Management) | Introductory Java and object-oriented programming practice |
+| [MyMiniCloud](https://github.com/dhoang15/Nhom19minicloud) | Academic team project: Docker Compose, API gateway, relational database, identity, object storage, DNS and monitoring. |
+| [B'TRIPLE POS](https://github.com/dhoang15/web_pos_fashion) | Academic point-of-sale web application: relational data, PHP/PDO JSON APIs, role-based access and Docker-based development. |
 
-### Learning focus
+### Engineering focus
 
-**Primary language:** Java 21 — syntax, OOP, collections, data structures, concurrency, JVM, testing and debugging.  
-**Data and APIs:** SQL (previously studied MySQL and SQL Server; practicing PostgreSQL), HTTP, REST, transactions, authorization and indexes.  
-**Delivery and operations:** Linux, TCP/IP, DNS, Git, Docker, CI/CD, observability, cloud fundamentals and secure development.
+Java · SQL · HTTP/APIs · Linux · Git · Docker · testing and debugging.
 
-I document reproducible experiments and honest limitations, using synthetic data and authorized local labs. Planned technologies do not represent professional experience.
+[Engineering learning roadmap](./ROADMAP.md) — a plan for building transferable foundations and reproducible project evidence, not a claim of completed work.
 
 <details>
-<summary>GitHub repository activity and language statistics</summary>
-
+<summary>Repository activity and language distribution</summary>
 <p align="center"><img src="./assets/activity.svg" alt="Recent repository activity" width="100%" /></p>
 <p align="center"><img src="./assets/stack.svg" alt="Public repository language distribution (not a proficiency rating)" width="100%" /></p>
-
 </details>
