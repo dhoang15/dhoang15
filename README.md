@@ -1,30 +1,40 @@
 <h1 align="center">Võ Nguyễn Duy Hoàng</h1>
+<p align="center"><strong>Backend Engineering · DevOps · Computer Networking</strong></p>
+<p align="center">Computer Networks &amp; Data Communications · Ton Duc Thang University<br/>Ho Chi Minh City, Vietnam</p>
 <p align="center">
-  <strong>Computer Networks &amp; Data Communications Student · Backend Engineering &amp; DevOps</strong><br/>
-  <a href="https://www.linkedin.com/in/duy-hoang-backend/">LinkedIn</a> · Ho Chi Minh City, Vietnam
+  <a href="https://www.linkedin.com/in/duy-hoang-backend/">LinkedIn</a> ·
+  <a href="https://github.com/dhoang15?tab=repositories">Repositories</a>
 </p>
+
+---
 
 ### About
 
-I am a student at Ton Duc Thang University interested in backend engineering, reliable systems, and secure software delivery. My academic work includes a containerized infrastructure lab and a retail point-of-sale application.
+I'm a Computer Networks & Data Communications student interested in reliable backend systems, web applications, and software delivery. My academic projects combine relational databases, HTTP APIs, containerized services, and network infrastructure.
 
-Java is my primary language for building software engineering fundamentals. I have studied relational databases with MySQL and SQL Server, computer networking, Linux fundamentals, Git and Docker.
+### Tech stack
+
+| Area | Technologies & engineering focus |
+| :--- | :--- |
+| **Languages** | Java · SQL · JavaScript · Python · PHP |
+| **Backend** | Spring Boot · REST APIs · Spring Data JPA · Spring Security |
+| **Web** | HTML · CSS · JavaScript · Fetch API · Bootstrap |
+| **Databases** | PostgreSQL · MySQL · Microsoft SQL Server |
+| **DevOps & tools** | Linux · Git · GitHub · Docker · Docker Compose · Maven · GitHub Actions |
+| **Testing & reliability** | JUnit · Mockito · integration testing · debugging · observability |
+| **Networking** | TCP/IP · DNS · HTTP · routing · firewall fundamentals |
+
+Java and Spring Boot are my current backend focus, alongside testing, CI/CD and database reliability.
 
 ### Selected projects
 
-| Project | What it demonstrates |
-| --- | --- |
-| [MyMiniCloud](https://github.com/dhoang15/Nhom19minicloud) | Academic team project: Docker Compose, API gateway, relational database, identity, object storage, DNS and monitoring. |
-| [B'TRIPLE POS](https://github.com/dhoang15/web_pos_fashion) | Academic point-of-sale web application: relational data, PHP/PDO JSON APIs, role-based access and Docker-based development. |
+| Project | Overview |
+| :--- | :--- |
+| **[B'TRIPLE POS](https://github.com/dhoang15/web_pos_fashion)** | Academic team retail web application with a POS interface, JSON APIs, relational data and Docker-based development. |
+| **[MyMiniCloud](https://github.com/dhoang15/Nhom19minicloud)** | Academic team infrastructure lab with containerized services, API gateway, identity, database, storage, DNS and monitoring. |
 
-### Engineering focus
+### Interests
 
-Java · SQL · HTTP/APIs · Linux · Git · Docker · testing and debugging.
+Backend development · relational data integrity · secure web APIs · system design · cloud infrastructure and observability.
 
-[Engineering learning roadmap](./ROADMAP.md) — a plan for building transferable foundations and reproducible project evidence, not a claim of completed work.
-
-<details>
-<summary>Repository activity and language distribution</summary>
-<p align="center"><img src="./assets/activity.svg" alt="Recent repository activity" width="100%" /></p>
-<p align="center"><img src="./assets/stack.svg" alt="Public repository language distribution (not a proficiency rating)" width="100%" /></p>
-</details>
+<sub>Focused on writing maintainable software, understanding how systems work, and building reproducible evidence.</sub>
